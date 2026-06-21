@@ -1,6 +1,6 @@
 # E-Commerce-App (ShopVerse)
 
-Develop e-commerce app by Gaju and Sudhir.
+Develop e-commerce app by Sudhir.
 
 A production-ready MERN stack e-commerce application with JWT authentication, cart management, order processing, and a dynamic home page.
 
@@ -79,9 +79,6 @@ Edit `server/.env` with your MongoDB URI and JWT secrets.
 npm run seed
 ```
 
-Demo accounts:
-- **User:** user@shop.com / user123
-- **Admin:** admin@shop.com / admin123
 
 ### 4. Run the app
 
